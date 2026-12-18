@@ -40,7 +40,11 @@ docs = [
 ]
 
 [dependency-groups]
-dev = ["pip>=24.2", "mypy>=1.4.0,<2", "pytest>=8,<9", "pydantic>=2.7.0,<3"]
+dev = [
+    "pytest >=9,<10",
+    "pydantic >=2.7.0,<3",
+    "ty >=1.5.0,<2",
+]
 docs = [
     "sphinx>=7.0.0",
     "sphinx-autodoc2 >=0.5.0,<1",
@@ -52,12 +56,6 @@ docs = [
 [tool.uv]
 default-groups = []
 cache-keys = [{file = "src/rust/*.rs"}]
-
-[tool.pyright]
-extraPaths = ["src/python"]
-include = ["src/python", "tests"]
-typeCheckingMode = "strict"
-reportMissingTypeStubs = false
 
 [tool.ruff]
 line-length = 88

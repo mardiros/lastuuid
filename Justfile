@@ -27,7 +27,7 @@ lint:
     uv run ruff check .
 
 typecheck:
-    uv run mypy lastuuid
+    uv run ty check src tests
 
 unittest testsuite=default_testsuite: develop
     uv run pytest -sxv {{testsuite}}
@@ -38,6 +38,7 @@ lf:
 fmt:
     uv run ruff check --fix .
     uv run ruff format src tests
+    uv run ty check --fix src tests
 
 release major_minor_patch: && changelog
     #!/bin/bash

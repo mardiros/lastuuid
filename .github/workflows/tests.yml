@@ -32,6 +32,10 @@ jobs:
       - name: Build tarball
         run: uv build
 
-      - name: "Test sdist"
+      - name: Check types
+        run: |
+          uv run ty check src/ tests/
+
+      - name: Run tests
         run: |
           uv run pytest -sxv

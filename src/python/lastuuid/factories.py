@@ -35,9 +35,9 @@ class NewTypeFactory(Generic[T]):
 
     def __call__(self, *args: Any, **kwargs: Any) -> T:
         """Generate a new value."""
-        val = self._id_factory(*args, **kwargs)  # type: ignore
+        val = self._id_factory(*args, **kwargs)
         if self._newtype:
-            val: T = self._newtype(val)  # type: ignore
+            val: T = self._newtype(val)
         return val  # type: ignore
 
 
