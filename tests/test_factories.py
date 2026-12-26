@@ -2,7 +2,6 @@ from typing import NewType, assert_type
 from uuid import UUID
 
 import pytest
-
 from lastuuid.factories import (
     LastUUIDFactory,
     NewTypeFactory,

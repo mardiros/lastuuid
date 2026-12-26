@@ -37,9 +37,9 @@ jobs:
         target: [x86_64, aarch64]
         manylinux: [auto]
         include:
-          - os: linux
-            manylinux: auto
-            target: i686
+          # - os: linux
+          #   manylinux: auto
+          #   target: i686
           - os: linux
             manylinux: auto
             target: aarch64
